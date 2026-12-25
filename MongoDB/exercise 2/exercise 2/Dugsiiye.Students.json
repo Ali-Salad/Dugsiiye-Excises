@@ -1,0 +1,137 @@
+[{
+  "_id": {
+    "$oid": "6b2c956ff319b94f2dacd44e"
+  },
+  "name": "kadiye",
+  "age": 12,
+  "state": "galmudug",
+  "district": "adado"
+},
+{
+  "_id": {
+    "$oid": "6b2c956ff319b94f2dacd44f"
+  },
+  "name": "dahiye",
+  "age": 15,
+  "state": "puntland",
+  "distract": "dangoranyo",
+  "courses": [
+    "R",
+    "python",
+    "sql",
+    "node.js",
+    "next.js",
+    "mern"
+  ],
+  "email": "dahiyeAden@gmail.com"
+},
+{
+  "_id": {
+    "$oid": "6b2c956ff319b94f2dacd450"
+  },
+  "name": "daadir",
+  "age": 35,
+  "state": "jubaland",
+  "distract": "afmadow"
+},
+{
+  "_id": {
+    "$oid": "6b2c956ff319b94f2dacd452"
+  },
+  "name": "siciid",
+  "age": 18,
+  "state": "koonfur-galbeed",
+  "distract": "buurhakaba",
+  "courses": [
+    "somali",
+    "english",
+    "math",
+    "seynis"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b2c956ff319b94f2dacd453"
+  },
+  "name": "buneyste",
+  "age": 30,
+  "state": "banadir",
+  "district": "yaaqshiid",
+  "courses": [
+    "python",
+    "c#",
+    "javascript",
+    "react"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b2c9d5caa9b8885efd69205"
+  },
+  "name": "jaamac",
+  "age": 22,
+  "state": "galmudug",
+  "email": "kadiye@email.com ",
+  "courses": [
+    "math",
+    "chemistery",
+    "english",
+    "biology",
+    "arabic"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b2c9d5caa9b8885efd69206"
+  },
+  "name": "osman",
+  "age": 34,
+  "state": "puntland",
+  "email": "osmanFarid@gmail.com",
+  "courses": [
+    "Pyhon",
+    "C++",
+    "C#"
+  ],
+  "district": ""
+},
+{
+  "_id": {
+    "$oid": "6b2c9d5caa9b8885efd69207"
+  },
+  "name": "madker",
+  "age": 19,
+  "state": "koonfur-galbeed",
+  "email": "madker@gmail.com",
+  "courses": [
+    "html",
+    "css",
+    "tailwindCss",
+    "github"
+  ],
+  "address": {
+    "city": "beydhabo",
+    "street1": "shati-gadud-st12",
+    "street2": "isha-beydhabo",
+    "postaCode": "BD-18298"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b2df27fa6cdf61658b64ac2"
+  },
+  "name": "maxamud",
+  "age": 56,
+  "distract": "quraar",
+  "state": "galmudug"
+},
+{
+  "_id": {
+    "$oid": "6b2df42ba6cdf61658b64ac3"
+  },
+  "name": "abdiJabaar",
+  "email": "abdiJabar@mog.edu.so",
+  "distract": "banadir",
+  "state": "banadir",
+  "age": 67
+}]
